@@ -1,36 +1,28 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Afrique Éclat - Site de la Culture Africaine
 
-## Getting Started
+Bienvenue sur **Afrique Éclat**, un site vitrine célébrant la riche diversité de la culture africaine. Ce projet met en lumière les proverbes, l'histoire, la galerie d'images, l'artisanat traditionnel et bien plus encore, tout en offrant une expérience utilisateur moderne et élégante. Conçu par **KingTang 👑**, ce site valorise l'héritage africain avec des standards visuels innovants, inspirés par des influences comme Apple, tout en préservant notre identité culturelle face à l'influence occidentale. #AfricanVisualStandards #KingTangRevolution
 
-First, run the development server:
+## Description
+Afrique Éclat est une plateforme numérique dédiée à explorer et partager la beauté de la culture africaine à travers :
+- Des proverbes et contes ancestraux.
+- Une galerie visuelle d'œuvres d'art et de paysages.
+- Une section artisanat mettant en avant les tissus (wax, ndop), sculptures et bijoux.
+- Une histoire riche et variée.
+- Un formulaire de contact pour interagir avec moi.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Le design intègre un thème Jour/Nuit avec des couleurs inspirées des terres africaines (Rouge terre, Or africain, Vert forêt) et des transitions fluides.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Technologies Utilisées
+- **Next.js** : Framework React pour un rendu côté serveur et une performance optimale.
+- **Tailwind CSS 4** : Framework CSS pour un design responsive et personnalisé avec gestion des thèmes.
+- **React Icons & PrimeIcons** : Icônes pour une interface intuitive.
+- **TypeScript** : Typage statique pour un code robuste.
+- **Google Fonts** : Polices élégantes (Playfair Display, Roboto, Ubuntu).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Installation
+Pour exécuter ce projet localement, suis ces étapes :
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Clone le dépôt** :
+   ```bash
+   git clone https://github.com/TangB5/mvp
+   cd mvp
